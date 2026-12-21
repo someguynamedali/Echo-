@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#101327">
+<title>ECHO · Zero Minute</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="ui.css">
+</head>
+<body>
+<div id="stage">
+ <canvas id="screen"></canvas>
+ <section id="title">
+  <div class="skyshade"></div>
+  <div class="corner"><i class="signal"></i> НОВЕРИС <b>/</b> 03:17:42</div>
+  <div id="toptools"></div>
+  <div id="branding">
+   <svg id="logo" viewBox="0 0 242 60" fill="currentColor" aria-label="ECHO">
+    <defs><g id="word"><path d="M0 0h50v12H14v11h31v12H14v11h36v12H0zM65 0h43v12H72v34h36v12H65v-5h-6V5h6zM118 0h14v23h24V0h14v58h-14V35h-24v23h-14z"/>
+    <path fill-rule="evenodd" d="M185 0h42v5h6v48h-6v5h-42v-5h-6V5h6zm8 12v34h26V12z"/></g></defs>
+    <use href="#word" x="3" y="2" fill="#f96769"/><use href="#word" y="1" fill="#69eddc"/><use href="#word" x="1"/>
+    <path d="M0 17h22v2H0zM139 27h37v2h-37zM211 48h31v2h-31z" fill="#343052"/>
+    <path d="M7 15h16v2H7zM155 28h23v2h-23zM201 49h20v2h-20z" fill="#8cf7df"/>
+   </svg>
+   <div class="subtitle">ZERO MINUTE</div>
+   <div id="startbuttons"></div>
+  </div>
+  <footer><span id="footnote">ГЛАВА 01　 /　 ОБЫЧНОЕ УТРО</span><span>v 2.1</span></footer>
+ </section>
+ <section id="hud" hidden>
+  <button id="task"></button>
+  <div id="quick"></div>
+  <div id="toast"></div>
+  <div id="prompt"></div>
+  <div id="joy"><i></i></div>
+  <div id="actions"></div>
+  <div id="keys"></div>
+  <div id="threat" hidden></div>
+ </section>
+ <div id="pop" hidden></div>
+ <div id="talk" hidden></div>
+ <div id="puzzle" hidden></div>
+ <div id="fade"></div>
+</div>
+<script src="actors.js"></script>
+<script src="title.js"></script>
+<script src="city.js"></script>
+<script src="interiors.js"></script>
+<script src="extras.js"></script>
+<script src="novel.js"></script>
+<script src="puzzles.js"></script>
+<script src="core.js"></script>
+<script src="world.js"></script>
+<script src="story.js"></script>
+<script src="phone.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
