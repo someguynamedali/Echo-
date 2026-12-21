@@ -1,0 +1,6 @@
+private/
+build/
+sdk/
+*.apk
+*.p12
+__pycache__/
