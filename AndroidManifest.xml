@@ -1,0 +1,20 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="kg.veil.echo" android:versionCode="20100" android:versionName="2.1.0">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35"/>
+    <uses-feature android:name="android.software.webview" android:required="true"/>
+    <uses-feature android:name="android.hardware.screen.landscape" android:required="true"/>
+    <application android:label="ECHO" android:icon="@mipmap/launcher"
+        android:roundIcon="@mipmap/launcher" android:theme="@style/EchoTheme"
+        android:usesCleartextTraffic="false" android:allowBackup="false"
+        android:appCategory="game" android:hardwareAccelerated="true"
+        android:enableOnBackInvokedCallback="false">
+        <activity android:name=".GameActivity" android:exported="true"
+            android:screenOrientation="sensorLandscape" android:launchMode="singleTop"
+            android:configChanges="orientation|screenSize|smallestScreenSize|keyboardHidden|keyboard|screenLayout|uiMode">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
