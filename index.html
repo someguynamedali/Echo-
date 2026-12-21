@@ -1,58 +1,37 @@
 <!doctype html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
-<meta name="theme-color" content="#101327">
-<title>ECHO · Zero Minute</title>
-<link rel="icon" href="data:,"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="ui.css">
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#051013"><title>ECHO 2.0 · Город VEIL</title>
+<link rel="stylesheet" href="style.css"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath fill='%23fa4245' d='M3 0h4v3h3v4H7v3H3V7H0V3h3z'/%3E%3C/svg%3E">
 </head>
 <body>
 <div id="stage">
- <canvas id="screen"></canvas>
- <section id="title">
-  <div class="skyshade"></div>
-  <div class="corner"><i class="signal"></i> НОВЕРИС <b>/</b> 03:17:42</div>
-  <div id="toptools"></div>
-  <div id="branding">
-   <svg id="logo" viewBox="0 0 242 60" fill="currentColor" aria-label="ECHO">
-    <defs><g id="word"><path d="M0 0h50v12H14v11h31v12H14v11h36v12H0zM65 0h43v12H72v34h36v12H65v-5h-6V5h6zM118 0h14v23h24V0h14v58h-14V35h-24v23h-14z"/>
-    <path fill-rule="evenodd" d="M185 0h42v5h6v48h-6v5h-42v-5h-6V5h6zm8 12v34h26V12z"/></g></defs>
-    <use href="#word" x="3" y="2" fill="#f96769"/><use href="#word" y="1" fill="#69eddc"/><use href="#word" x="1"/>
-    <path d="M0 17h22v2H0zM139 27h37v2h-37zM211 48h31v2h-31z" fill="#343052"/>
-    <path d="M7 15h16v2H7zM155 28h23v2h-23zM201 49h20v2h-20z" fill="#8cf7df"/>
-   </svg>
-   <div class="subtitle">ZERO MINUTE</div>
-   <div id="startbuttons"></div>
-  </div>
-  <footer><span id="footnote">ГЛАВА 01　 /　 ОБЫЧНОЕ УТРО</span><span>v 2.1</span></footer>
- </section>
- <section id="hud" hidden>
-  <button id="task"></button>
-  <div id="quick"></div>
-  <div id="toast"></div>
-  <div id="prompt"></div>
-  <div id="joy"><i></i></div>
-  <div id="actions"></div>
-  <div id="keys"></div>
-  <div id="threat" hidden></div>
- </section>
- <div id="pop" hidden></div>
- <div id="talk" hidden></div>
- <div id="puzzle" hidden></div>
- <div id="fade"></div>
+<canvas id="game"></canvas>
+<main id="home">
+<div id="scene"></div><div id="mist"></div><canvas id="rain"></canvas>
+<header><span class="rec"><i></i> REC <b>03:17:42</b></span><div class="actions"><button class="sq" id="helpHome" aria-label="Управление"></button><button class="sq" id="gearHome" aria-label="Настройки"></button><button class="sq" id="sound" aria-label="Звук"></button></div></header>
+<section id="menu">
+<canvas id="logo" width="860" height="232" aria-label="ECHO"></canvas>
+<div class="episode"><b id="chapter"></b> <svg class="wave" viewBox="0 0 72 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M0 10h20l5-4 5 7 6-11 5 16 6-11 5 3h20"/></svg><b id="epName"></b></div>
+<nav id="nav"></nav>
+</section>
+<button id="bonus" hidden>Попытка №731</button><footer><div id="phones"></div><span>V.2.0</span></footer>
+</main>
+<div id="hud" hidden>
+<header><div id="status"><div id="phase">REAL</div><div id="stats"></div></div><div class="actions"><button class="sq" id="sneak" aria-label="Тихий шаг"></button><button class="sq" id="journal" aria-label="Журнал"></button><button class="sq" id="pause" aria-label="Пауза"></button></div></header>
+<div id="objective"></div><div id="danger"></div><div id="toast"></div>
+<div id="interaction"></div>
+<div id="stick"><div id="nub"></div></div>
+<div id="pad"></div><div id="keys"></div>
 </div>
-<script src="actors.js"></script>
-<script src="title.js"></script>
-<script src="city.js"></script>
-<script src="interiors.js"></script>
-<script src="extras.js"></script>
-<script src="novel.js"></script>
-<script src="puzzles.js"></script>
-<script src="core.js"></script>
-<script src="world.js"></script>
-<script src="story.js"></script>
-<script src="phone.js"></script>
-<script src="main.js"></script>
-</body>
-</html>
+<div id="shade" hidden><article id="panel" role="dialog" aria-modal="true"></article></div>
+<section id="cinema" hidden>
+<canvas id="shot" width="640" height="360"></canvas>
+<header><b id="reelTitle"></b><div class="actions"><button id="playFilm"></button><button id="skip">Пропустить »</button></div></header>
+<div id="sub"><strong id="speaker"></strong><small id="captionIndex"></small><p id="caption" aria-live="polite"></p><button id="nextLine" aria-label="Следующая реплика">Далее ▸</button></div>
+<div id="decide" hidden></div><div id="filmProgress"></div>
+</section>
+</div>
+<script src="landscape.js"></script><script src="world.js"></script><script src="render.js"></script><script src="art.js"></script><script src="effects.js"></script><script src="app.js"></script>
+<script src="chapters.js"></script><script src="challenges.js"></script><script src="cinema.js"></script><script src="campaign.js"></script><script src="district.js"></script><script src="android.js"></script><script src="phone.js"></script>
+</body></html>
